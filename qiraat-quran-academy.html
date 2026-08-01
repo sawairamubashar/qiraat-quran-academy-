@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qiraat Quran Academy — Founded by Sawaira Mubashar</title>
+<meta name="description" content="Qiraat Quran Academy - Learn Quran online with expert teachers. Tajweed, Hifz, Noorani Qaida, Arabic & Islamic Studies courses available worldwide. Founded by Sawaira Mubashar.">
+<meta name="keywords" content="Quran Academy, Learn Quran Online, Tajweed, Hifz, Noorani Qaida, Islamic education, online Quran classes, Arabic language, Quran for kids, Tafsir, Quran Translation, Qiraat Quran Academy, Sawaira Mubashar">
+<meta name="author" content="Sawaira Mubashar - Qiraat Quran Academy">
+<meta name="owner" content="Sawaira Mubashar">
+<meta name="copyright" content="© 2025 Qiraat Quran Academy - Sawaira Mubashar">
+<meta name="contact" content="qiraatquranacademy@gmail.com">
+<meta name="reply-to" content="qiraatquranacademy@gmail.com">
+<meta property="og:title" content="Qiraat Quran Academy | Founded by Sawaira Mubashar">
+<meta property="og:description" content="Learn Quran online with certified teachers. Tajweed, Hifz, Arabic & Islamic Studies — 5 days a week, worldwide. Founded by Sawaira Mubashar.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Qiraat Quran Academy">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Qiraat Quran Academy | Sawaira Mubashar">
+<meta name="twitter:description" content="Learn Quran online with certified teachers. Tajweed, Hifz, Arabic & Islamic Studies — 5 days a week, worldwide.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --emerald: #1a6b47;
+    --emerald-light: #2d8f62;
+    --emerald-deep: #0f4530;
+    --gold: #c9a84c;
+    --gold-light: #e8c97a;
+    --gold-pale: #f9f3e3;
+    --ivory: #fdfaf4;
+    --cream: #f5ede0;
+    --dark: #1a1a1a;
+    --text: #2c2c2c;
+    --muted: #6b6b6b;
+    --border: #ddd0b8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--ivory);
+    color: var(--text);
+    line-height: 1.8;
+  }
+
+  /* ── COVER ── */
+  .cover {
+    min-height: 100vh;
+    background: var(--emerald-deep);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    padding: 60px 40px;
+  }
+  .cover::before {
+    content: '';
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse at 20% 80%, rgba(201,168,76,0.12) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 20%, rgba(45,143,98,0.2) 0%, transparent 60%);
+  }
+  .cover-pattern {
+    position: absolute; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a84c' fill-opacity='0.06'%3E%3Cpath d='M30 0l30 30-30 30L0 30z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .cover-badge {
+    font-family: 'Amiri', serif;
+    font-size: 2.2rem;
+    color: var(--gold);
+    margin-bottom: 20px;
+    position: relative;
+    letter-spacing: 2px;
+  }
+  .cover h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 700;
+    color: var(--ivory);
+    line-height: 1.1;
+    position: relative;
+    margin-bottom: 8px;
+  }
+  .cover h1 span { color: var(--gold); }
+  .cover-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    color: var(--gold-light);
+    font-style: italic;
+    margin-bottom: 32px;
+    position: relative;
+    letter-spacing: 1px;
+  }
+  .cover-divider {
+    width: 120px; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 0 auto 32px;
+    position: relative;
+  }
+  .cover-tags {
+    display: flex; flex-wrap: wrap; gap: 12px;
+    justify-content: center;
+    position: relative;
+  }
+  .cover-tag {
+    border: 1px solid rgba(201,168,76,0.4);
+    color: var(--gold-light);
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  /* ── OWNER BADGE ── */
+  .owner-badge {
+    position: relative;
+    margin-top: 40px;
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.35);
+    border-radius: 50px;
+    padding: 10px 24px 10px 14px;
+  }
+  .owner-avatar {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--emerald));
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+    flex-shrink: 0;
+  }
+  .owner-info { text-align: left; }
+  .owner-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    color: var(--ivory);
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  .owner-title {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+  }
+
+  /* ── FOUNDER SECTION ── */
+  .founder-card {
+    background: linear-gradient(135deg, var(--emerald-deep), #0d3b29);
+    border: 1px solid rgba(201,168,76,0.25);
+    border-radius: 12px;
+    padding: 40px 44px;
+    margin-top: 32px;
+    display: flex;
+    gap: 36px;
+    align-items: flex-start;
+  }
+  @media(max-width:680px){ .founder-card { flex-direction: column; padding: 28px 24px; } }
+  .founder-monogram {
+    width: 88px; height: 88px; min-width: 88px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--emerald));
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #fff;
+  }
+  .founder-details {}
+  .founder-label {
+    font-size: 0.72rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+  .founder-name-display {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    color: var(--ivory);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 6px;
+  }
+  .founder-role-display {
+    font-size: 0.82rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 18px;
+  }
+  .founder-bio {
+    font-size: 0.95rem;
+    color: rgba(253,250,244,0.7);
+    line-height: 1.8;
+    max-width: 560px;
+  }
+  .founder-contact-row {
+    display: flex; flex-wrap: wrap; gap: 16px; margin-top: 18px;
+  }
+  .founder-contact-item {
+    display: inline-flex; align-items: center; gap: 7px;
+    color: var(--gold-light);
+    font-size: 0.85rem;
+    text-decoration: none;
+  }
+  .founder-contact-item:hover { color: var(--gold); }
+
+  /* ── LAYOUT ── */
+  .container { max-width: 960px; margin: 0 auto; padding: 0 32px; }
+
+  /* ── CHAPTER HEADER ── */
+  .chapter {
+    background: var(--emerald-deep);
+    padding: 56px 0 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .chapter::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .chapter-num {
+    font-family: 'Amiri', serif;
+    color: var(--gold);
+    font-size: 0.85rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .chapter h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    color: var(--ivory);
+    font-weight: 600;
+  }
+
+  /* ── SECTION ── */
+  .section { padding: 64px 0; }
+  .section + .section { border-top: 1px solid var(--border); }
+
+  .section-label {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--emerald);
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    color: var(--emerald-deep);
+    font-weight: 700;
+    margin-bottom: 24px;
+    line-height: 1.2;
+  }
+  .section-title span { color: var(--gold); }
+  .section-text { color: var(--muted); font-size: 1rem; max-width: 720px; }
+  .section-text + .section-text { margin-top: 14px; }
+
+  /* ── GOLD BOX ── */
+  .gold-box {
+    background: linear-gradient(135deg, var(--emerald-deep), var(--emerald));
+    border-left: 4px solid var(--gold);
+    border-radius: 4px;
+    padding: 28px 32px;
+    margin: 32px 0;
+  }
+  .gold-box p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    color: var(--ivory);
+    font-style: italic;
+    line-height: 1.6;
+  }
+  .gold-box cite {
+    display: block; margin-top: 12px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.8rem;
+    color: var(--gold-light);
+    letter-spacing: 1px;
+    font-style: normal;
+  }
+
+  /* ── CARDS GRID ── */
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 32px; }
+  .card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 28px 24px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--emerald), var(--gold));
+  }
+  .card-icon { font-size: 2rem; margin-bottom: 14px; }
+  .card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    color: var(--emerald-deep);
+    margin-bottom: 10px;
+    font-weight: 700;
+  }
+  .card p { font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
+  .card-tag {
+    display: inline-block; margin-top: 14px;
+    background: var(--gold-pale);
+    color: var(--emerald-deep);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 4px 12px;
+    border-radius: 20px;
+  }
+
+  /* ── LIST STYLES ── */
+  .check-list { list-style: none; margin-top: 20px; }
+  .check-list li {
+    padding: 10px 0 10px 36px;
+    position: relative;
+    border-bottom: 1px solid rgba(221,208,184,0.5);
+    font-size: 0.95rem;
+    color: var(--text);
+  }
+  .check-list li::before {
+    content: '✦';
+    position: absolute; left: 0; top: 10px;
+    color: var(--gold);
+    font-size: 0.9rem;
+  }
+  .check-list li strong { color: var(--emerald-deep); }
+
+  /* ── TABLE ── */
+  .price-table { width: 100%; border-collapse: collapse; margin-top: 28px; }
+  .price-table th {
+    background: var(--emerald-deep);
+    color: var(--ivory);
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    font-weight: 500;
+  }
+  .price-table td {
+    padding: 13px 18px;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.92rem;
+  }
+  .price-table tr:nth-child(even) td { background: var(--cream); }
+  .price-table .highlight { color: var(--emerald); font-weight: 600; }
+  .price-table .gold-text { color: var(--gold); font-weight: 600; }
+
+  /* ── TWO COLUMN ── */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  @media(max-width:680px){ .two-col { grid-template-columns: 1fr; } }
+
+  /* ── TAGLINES ── */
+  .tagline-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap: 16px; margin-top: 28px; }
+  .tagline-item {
+    background: var(--emerald-deep);
+    border-radius: 6px;
+    padding: 20px 22px;
+    border-left: 3px solid var(--gold);
+  }
+  .tagline-item span {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: var(--ivory);
+    font-style: italic;
+    display: block;
+    margin-bottom: 6px;
+  }
+  .tagline-num { color: var(--gold); font-size: 0.75rem; letter-spacing: 2px; }
+
+  /* ── LOGO CONCEPT ── */
+  .logo-demo {
+    background: var(--emerald-deep);
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    margin: 32px 0;
+  }
+  .logo-mark {
+    display: inline-flex; align-items: center; gap: 16px;
+    margin-bottom: 20px;
+  }
+  .logo-icon {
+    width: 64px; height: 64px;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Amiri', serif;
+    font-size: 1.6rem;
+    color: var(--gold);
+  }
+  .logo-text-wrap { text-align: left; }
+  .logo-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    color: var(--ivory);
+    font-weight: 700;
+    line-height: 1;
+  }
+  .logo-name span { color: var(--gold); }
+  .logo-tagline-text {
+    font-size: 0.7rem;
+    color: var(--gold-light);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+  .color-swatches { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
+  .swatch { text-align: center; }
+  .swatch-box { width: 60px; height: 60px; border-radius: 8px; margin: 0 auto 8px; }
+  .swatch p { font-size: 0.72rem; color: var(--gold-light); }
+
+  /* ── STEPS ── */
+  .steps { margin-top: 28px; }
+  .step { display: flex; gap: 20px; margin-bottom: 24px; }
+  .step-num {
+    width: 40px; height: 40px; min-width: 40px;
+    background: var(--emerald-deep);
+    color: var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+  .step-body h4 { color: var(--emerald-deep); margin-bottom: 4px; font-weight: 600; }
+  .step-body p { font-size: 0.9rem; color: var(--muted); }
+
+  /* ── FINANCE TABLE ── */
+  .finance-box {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 24px;
+  }
+  .finance-header {
+    background: var(--emerald);
+    color: var(--ivory);
+    padding: 14px 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  .finance-row {
+    display: flex; justify-content: space-between;
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.9rem;
+  }
+  .finance-row:last-child { border-bottom: none; }
+  .finance-row .val { font-weight: 600; color: var(--emerald); }
+  .finance-total {
+    background: var(--gold-pale);
+    font-weight: 700;
+    color: var(--emerald-deep);
+  }
+  .finance-total .val { color: var(--emerald-deep); }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 24px; margin-top: 28px; }
+  .testimonial {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 28px 24px;
+    position: relative;
+  }
+  .testimonial::before {
+    content: '"';
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem;
+    color: var(--gold);
+    position: absolute;
+    top: 10px; left: 20px;
+    line-height: 1;
+    opacity: 0.4;
+  }
+  .testimonial p { font-style: italic; color: var(--muted); padding-top: 20px; font-size: 0.92rem; }
+  .testimonial-author { margin-top: 16px; font-weight: 600; color: var(--emerald-deep); font-size: 0.88rem; }
+  .testimonial-role { font-size: 0.78rem; color: var(--muted); }
+
+  /* ── FAQ ── */
+  .faq { margin-top: 28px; }
+  .faq-item { border-bottom: 1px solid var(--border); padding: 20px 0; }
+  .faq-q { font-weight: 600; color: var(--emerald-deep); margin-bottom: 8px; }
+  .faq-q::before { content: 'Q: '; color: var(--gold); }
+  .faq-a { font-size: 0.92rem; color: var(--muted); padding-left: 20px; }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--emerald-deep);
+    padding: 60px 0 32px;
+    text-align: center;
+  }
+  .footer-arabic {
+    font-family: 'Amiri', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  .footer-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    color: var(--ivory);
+    margin-bottom: 8px;
+  }
+  .footer-slogan {
+    font-style: italic;
+    color: var(--gold-light);
+    margin-bottom: 24px;
+  }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin-bottom: 32px; }
+  .footer-links a { color: rgba(253,250,244,0.6); font-size: 0.85rem; text-decoration: none; }
+  .footer-copy { font-size: 0.78rem; color: rgba(253,250,244,0.35); }
+  .footer-contact { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-bottom: 24px; }
+  .footer-contact a {
+    color: var(--gold-light);
+    font-size: 0.88rem;
+    text-decoration: none;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .footer-contact a:hover { color: var(--gold); }
+
+  /* ── PRINT / NAV ── */
+  .toc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 36px 40px;
+    margin: 40px auto;
+    max-width: 680px;
+  }
+  .toc h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    color: var(--emerald-deep);
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  .toc ol { counter-reset: toc; padding: 0; }
+  .toc li {
+    counter-increment: toc;
+    list-style: none;
+    display: flex; align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dashed var(--border);
+    font-size: 0.92rem;
+    color: var(--text);
+    gap: 12px;
+  }
+  .toc li::before {
+    content: counter(toc, decimal-leading-zero);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    color: var(--gold);
+    min-width: 28px;
+    font-weight: 700;
+  }
+
+  @media print {
+    .cover { min-height: auto; }
+    .chapter, .section { page-break-inside: avoid; }
+  }
+  @media(max-width: 600px) {
+    .container { padding: 0 18px; }
+    .cards { grid-template-columns: 1fr; }
+    .two-col { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-pattern"></div>
+  <div class="cover-badge">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+  <h1>Qiraat <span>Quran</span><br>Academy</h1>
+  <div class="cover-sub">Complete Brand, Business & Operations Document</div>
+  <div class="cover-divider"></div>
+  <div class="cover-tags">
+    <span class="cover-tag">Brand Identity</span>
+    <span class="cover-tag">Business Plan</span>
+    <span class="cover-tag">Courses</span>
+    <span class="cover-tag">Marketing</span>
+    <span class="cover-tag">Website Copy</span>
+    <span class="cover-tag">Financial Projections</span>
+  </div>
+  <div class="owner-badge">
+    <div class="owner-avatar">SM</div>
+    <div class="owner-info">
+      <div class="owner-name">Sawaira Mubashar</div>
+      <div class="owner-title">Founder &amp; Business Owner</div>
+    </div>
+  </div>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<div class="container">
+  <div class="toc">
+    <h3>Table of Contents</h3>
+    <ol>
+      <li>Meet the Founder — Sawaira Mubashar</li>
+      <li>Brand Identity — Logo, Colors &amp; Slogan</li>
+      <li>Mission, Vision &amp; Core Values</li>
+      <li>Academy Overview &amp; USPs</li>
+      <li>Courses Offered</li>
+      <li>Teacher Standards &amp; Recruitment</li>
+      <li>Student Enrollment Process</li>
+      <li>Fee Structure</li>
+      <li>Website Content (All Pages)</li>
+      <li>Marketing Strategy</li>
+      <li>Certificates &amp; Progress Tracking</li>
+      <li>Parent Communication System</li>
+      <li>Business Plan &amp; Financial Projections</li>
+      <li>10 Marketing Taglines</li>
+    </ol>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 1 — BRAND IDENTITY
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 01</div>
+    <h2>Brand Identity</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="section-label">Logo Concept</div>
+    <div class="section-title">Visual <span>Identity</span></div>
+
+    <div class="logo-demo">
+      <div class="logo-mark">
+        <div class="logo-icon">ق</div>
+        <div class="logo-text-wrap">
+          <div class="logo-name">Qiraat <span>Quran</span> Academy</div>
+          <div class="logo-tagline-text">Illuminating Hearts · Worldwide</div>
+        </div>
+      </div>
+      <p style="color:rgba(253,250,244,0.55); font-size:0.85rem; max-width:500px; margin:0 auto 24px;">
+        The logo merges a crescent moon arc with an open book — symbolising knowledge, light, and the divine guidance of the Quran. The Arabic letter ق (Qaf) anchors the mark with classical Islamic heritage.
+      </p>
+      <div class="color-swatches">
+        <div class="swatch"><div class="swatch-box" style="background:#0f4530;"></div><p>Emerald Deep<br>#0F4530</p></div>
+        <div class="swatch"><div class="swatch-box" style="background:#1a6b47;"></div><p>Sacred Green<br>#1A6B47</p></div>
+        <div class="swatch"><div class="swatch-box" style="background:#c9a84c;"></div><p>Divine Gold<br>#C9A84C</p></div>
+        <div class="swatch"><div class="swatch-box" style="background:#fdfaf4;"></div><p>Pure Ivory<br>#FDFAF4</p></div>
+        <div class="swatch"><div class="swatch-box" style="background:#2c2c2c; border:1px solid #555;"></div><p>Night Ink<br>#2C2C2C</p></div>
+      </div>
+    </div>
+
+    <div class="section-label" style="margin-top:40px;">Official Slogan</div>
+    <div class="gold-box">
+      <p>"Illuminating Hearts, One Verse at a Time."</p>
+      <cite>— Official Slogan of Qiraat Quran Academy</cite>
+    </div>
+    <p class="section-text">Typography: <strong>Cormorant Garamond</strong> (display headings) paired with <strong>Jost</strong> (body copy) and <strong>Amiri</strong> (Arabic script). This combination reflects scholarly elegance with modern readability.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 2 — MISSION & VISION
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 02</div>
+    <h2>Mission, Vision & Values</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="two-col">
+      <div>
+        <div class="section-label">Our Mission</div>
+        <div class="section-title">Why We <span>Exist</span></div>
+        <p class="section-text">To provide authentic, accessible, and transformative Quran education to every Muslim across the globe — empowering learners of all ages to connect deeply with the words of Allah through qualified teachers, structured curricula, and a nurturing Islamic environment.</p>
+        <div class="gold-box" style="margin-top:24px;">
+          <p>"We do not just teach the Quran — we build a lifelong relationship between the learner and the Book of Allah."</p>
+        </div>
+      </div>
+      <div>
+        <div class="section-label">Our Vision</div>
+        <div class="section-title">Where We're <span>Going</span></div>
+        <p class="section-text">To become the world's most trusted Quran academy — serving 100,000+ students across 50+ countries by 2030, making certified Quran education available to every Muslim household, regardless of geography or background.</p>
+        <div class="gold-box" style="margin-top:24px;">
+          <p>"A world where every Muslim has a qualified teacher, a structured learning path, and an Ijazah within reach."</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:48px;">
+      <div class="section-label">Core Values</div>
+      <div class="section-title">What We <span>Stand For</span></div>
+      <div class="cards" style="margin-top:24px;">
+        <div class="card"><div class="card-icon">📖</div><h3>Authenticity</h3><p>All teaching rooted in verified chains of transmission (Sanad) and classical Islamic scholarship.</p></div>
+        <div class="card"><div class="card-icon">🌍</div><h3>Accessibility</h3><p>Flexible schedules, multilingual teachers, and scholarships ensure no learner is left behind.</p></div>
+        <div class="card"><div class="card-icon">⭐</div><h3>Excellence</h3><p>Rigorous teacher vetting, structured curricula, and regular assessments maintain the highest standards.</p></div>
+        <div class="card"><div class="card-icon">🤝</div><h3>Community</h3><p>A warm, inclusive environment where students, parents, and teachers grow together in faith.</p></div>
+        <div class="card"><div class="card-icon">🛡️</div><h3>Integrity</h3><p>Transparent pricing, honest progress reporting, and full safeguarding compliance at all times.</p></div>
+        <div class="card"><div class="card-icon">💡</div><h3>Innovation</h3><p>Modern learning management systems combined with time-honoured pedagogical methods.</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     FOUNDER SECTION
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Meet the Founder</div>
+    <h2>About the Business Owner</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="section-label">Leadership</div>
+    <div class="section-title">The Vision Behind <span>Qiraat Quran Academy</span></div>
+    <div class="founder-card">
+      <div class="founder-monogram">SM</div>
+      <div class="founder-details">
+        <div class="founder-label">Founder &amp; Business Owner</div>
+        <div class="founder-name-display">Sawaira Mubashar</div>
+        <div class="founder-role-display">CEO · Qiraat Quran Academy</div>
+        <p class="founder-bio">
+          Sawaira Mubashar is the founder and business owner of Qiraat Quran Academy — a passionate advocate for accessible, authentic Quran education for Muslims worldwide. Driven by a deep love for the Quran and a commitment to excellence in Islamic teaching, she established QQA to bridge the gap between qualified scholarship and learners across every corner of the world. Under her leadership, the academy combines rigorous academic standards with a nurturing, inclusive environment that empowers students of all ages and backgrounds to connect with the words of Allah.
+        </p>
+        <div class="founder-contact-row">
+          <a class="founder-contact-item" href="mailto:qiraatquranacademy@gmail.com">✉ qiraatquranacademy@gmail.com</a>
+          <a class="founder-contact-item" href="tel:03441243317">📞 0344 124 3317</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 3 — ACADEMY OVERVIEW
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 03</div>
+    <h2>Academy Overview & USPs</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <p class="section-text">Qiraat Quran Academy (QQA) is an internationally recognised Islamic education institution offering both online live instruction and onsite classes. Founded on the principles of <em>Ilm</em> (knowledge), <em>Ikhlas</em> (sincerity), and <em>Ihsan</em> (excellence), QQA serves children as young as 4, adults, converts, and advanced scholars seeking Ijazah certification.</p>
+    <p class="section-text" style="margin-top:14px;">With a faculty of certified Huffaz and Islamic scholars from Egypt, Pakistan, Saudi Arabia, and Malaysia, QQA delivers a world-class learning experience in over 12 languages — making authentic Quran education truly accessible worldwide.</p>
+
+    <div style="margin-top:40px;">
+      <div class="section-label">Unique Selling Points</div>
+      <div class="section-title">Why Choose <span>QQA?</span></div>
+      <ul class="check-list">
+        <li><strong>Certified Teachers with Ijazah & Sanad</strong> — Every instructor holds a verified chain of transmission back to the Prophet ﷺ</li>
+        <li><strong>One-to-One & Group Classes</strong> — Personalised attention or cost-effective group learning, learner's choice</li>
+        <li><strong>Online + Onsite Model</strong> — Live HD video classes from home or in-person at our centres</li>
+        <li><strong>Free Trial Class</strong> — Every new student receives one complimentary session before committing</li>
+        <li><strong>Multilingual Faculty</strong> — Teaching available in English, Urdu, Arabic, French, Turkish, Malay, and more</li>
+        <li><strong>Female Teachers for Female Students</strong> — A dedicated cadre of qualified female scholars for women and girls</li>
+        <li><strong>Flexible Scheduling</strong> — Morning, evening, and weekend slots across all time zones</li>
+        <li><strong>Accredited Certificates</strong> — Internationally recognised completion certificates for every course</li>
+        <li><strong>Progress Reports Every Month</strong> — Parents receive detailed PDF reports on their child's advancement</li>
+        <li><strong>Scholarship Programme</strong> — Partial and full bursaries available for students from low-income households</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 4 — COURSES
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 04</div>
+    <h2>Courses Offered</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="cards">
+
+      <div class="card">
+        <div class="card-icon">📚</div>
+        <h3>Nazra Quran</h3>
+        <p>Learn to read the Quran with correct pronunciation. Covers Arabic alphabet, vowel marks, and connected letter reading. Suitable for complete beginners of all ages.</p>
+        <span class="card-tag">3–6 Months · Beginner</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🎙️</div>
+        <h3>Tajweed ul-Quran</h3>
+        <p>Master the rules of Quranic recitation. Covers Makharij (articulation points), Sifaat (characteristics), rules of Noon Saakin, Meem Saakin, Madd, and Waqf.</p>
+        <span class="card-tag">6–12 Months · Beginner–Advanced</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🌟</div>
+        <h3>Hifz ul-Quran</h3>
+        <p>A structured Quran memorisation programme with daily revision schedules, Sabaq, Sabqi, and Manzil tracking. Supported by qualified Huffaz and revision partners.</p>
+        <span class="card-tag">2–5 Years · Intermediate</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔤</div>
+        <h3>Quran Translation</h3>
+        <p>Understand the meaning of every verse. Word-by-word translation followed by contextual explanation. Available in Urdu, English, French, and Malay.</p>
+        <span class="card-tag">6–12 Months · All Levels</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">📜</div>
+        <h3>Tafsir ul-Quran</h3>
+        <p>In-depth Quranic exegesis based on classical and contemporary Tafsir literature (Ibn Kathir, Al-Jalalayn, Maariful Quran). Includes historical context and Asbab al-Nuzul.</p>
+        <span class="card-tag">12–24 Months · Advanced</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🕌</div>
+        <h3>Islamic Studies</h3>
+        <p>Comprehensive modules covering Aqeedah (creed), Fiqh (jurisprudence), Seerah (Prophetic biography), Hadith sciences, and Islamic ethics for all age groups.</p>
+        <span class="card-tag">Ongoing · All Levels</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🗣️</div>
+        <h3>Arabic Language</h3>
+        <p>Modern Standard Arabic and Quranic Arabic from beginner to advanced. Covers grammar (Nahw & Sarf), conversation, reading, and writing — essential for deeper Quranic comprehension.</p>
+        <span class="card-tag">6–18 Months · All Levels</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">👶</div>
+        <h3>Kids Quran Foundation</h3>
+        <p>A specially designed programme for children aged 4–8. Interactive lessons using visuals, songs (nasheeds), and storytelling to build a love for the Quran from an early age.</p>
+        <span class="card-tag">3 Months · Children</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 5 — TEACHER STANDARDS
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 05</div>
+    <h2>Teacher Standards & Recruitment</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="section-label">Qualification Requirements</div>
+    <div class="section-title">Our <span>Faculty Standards</span></div>
+    <ul class="check-list">
+      <li><strong>Hafiz/Hafiza of the Quran</strong> — Complete memorisation of the 30 Juz with error-free recitation</li>
+      <li><strong>Ijazah in Hafs 'an 'Asim</strong> — Verified chain of Quran transmission (Sanad Muttasil)</li>
+      <li><strong>Formal Islamic Education</strong> — Alim/Alima degree or equivalent from a recognised Islamic institution</li>
+      <li><strong>Teaching Experience</strong> — Minimum 2 years of Quran instruction experience (verifiable references)</li>
+      <li><strong>DBS / Background Check</strong> — Enhanced criminal record check for all teachers working with minors</li>
+      <li><strong>Safeguarding Training</strong> — Completion of QQA's Child Protection & Safeguarding certification</li>
+      <li><strong>Technology Proficiency</strong> — Competency with Zoom/Teams, LMS platform, and digital whiteboard tools</li>
+      <li><strong>Language Skills</strong> — Fluency in at least one language other than Arabic preferred</li>
+    </ul>
+
+    <div style="margin-top:48px;">
+      <div class="section-label">Recruitment Process</div>
+      <div class="section-title">Hiring the <span>Best</span></div>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><div class="step-body"><h4>Online Application</h4><p>Submit CV, qualifications, Ijazah certificate, and a recorded Quran recitation sample via our faculty portal.</p></div></div>
+        <div class="step"><div class="step-num">2</div><div class="step-body"><h4>Academic Assessment</h4><p>A senior scholar evaluates the applicant's Tajweed, recitation, and subject knowledge through a live Quran reading and viva voce.</p></div></div>
+        <div class="step"><div class="step-num">3</div><div class="step-body"><h4>Teaching Demonstration</h4><p>A 20-minute mock lesson delivered online or in-person, assessed by the Academic Director on pedagogy and communication.</p></div></div>
+        <div class="step"><div class="step-num">4</div><div class="step-body"><h4>Background Verification</h4><p>DBS check, reference verification, and document authentication. Full compliance with local child protection laws.</p></div></div>
+        <div class="step"><div class="step-num">5</div><div class="step-body"><h4>Induction & Training</h4><p>A 2-week paid induction covering QQA's curriculum, LMS platform, safeguarding, and communication protocols.</p></div></div>
+        <div class="step"><div class="step-num">6</div><div class="step-body"><h4>Probationary Period</h4><p>3-month probation with monthly lesson observations, student feedback, and mentorship from a senior teacher.</p></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 6 — ENROLLMENT
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 06</div>
+    <h2>Student Enrollment Process</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><div class="step-body"><h4>Visit Website & Book Free Trial</h4><p>Students visit qiraatquranacademy.com, select a course and preferred time slot, and book their complimentary free trial class.</p></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-body"><h4>Assessment Session (Free)</h4><p>A qualified teacher conducts a 30-minute placement assessment to determine the student's current level and recommend the most suitable course and pace.</p></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-body"><h4>Course Recommendation & Proposal</h4><p>The academic team sends a personalised learning plan including recommended course, schedule, teacher match, and fee breakdown.</p></div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-body"><h4>Enrollment & Payment</h4><p>Student or parent completes the online enrollment form, uploads any required documents (for Hifz or Ijazah programmes), and pays the first month's fee securely.</p></div></div>
+      <div class="step"><div class="step-num">5</div><div class="step-body"><h4>Welcome Onboarding Kit</h4><p>Student receives a digital welcome pack: login credentials for the LMS, class schedule, teacher profile, course syllabus, and a personal learning roadmap.</p></div></div>
+      <div class="step"><div class="step-num">6</div><div class="step-body"><h4>First Class & Orientation</h4><p>The assigned teacher contacts the student/parent to introduce themselves and conduct the first official class with a brief orientation to the learning platform.</p></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 7 — FEE STRUCTURE
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 07</div>
+    <h2>Fee Structure</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="section-label">Online 1-to-1 Classes (Per Month)</div>
+    <table class="price-table">
+      <thead>
+        <tr><th>Course</th><th>Classes/Week</th><th>Monthly Fee</th><th>Annual Fee (Save 10%)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Nazra Quran</td><td>5 × 30 min</td><td class="highlight">£35 / $43</td><td class="gold-text">£378 / $465</td></tr>
+        <tr><td>Tajweed ul-Quran</td><td>5 × 45 min</td><td class="highlight">£45 / $55</td><td class="gold-text">£486 / $594</td></tr>
+        <tr><td>Hifz ul-Quran</td><td>5 × 45 min</td><td class="highlight">£75 / $92</td><td class="gold-text">£810 / $994</td></tr>
+        <tr><td>Quran Translation</td><td>5 × 60 min</td><td class="highlight">£50 / $62</td><td class="gold-text">£540 / $669</td></tr>
+        <tr><td>Tafsir ul-Quran</td><td>5 × 60 min</td><td class="highlight">£60 / $74</td><td class="gold-text">£648 / $799</td></tr>
+        <tr><td>Islamic Studies</td><td>5 × 45 min</td><td class="highlight">£40 / $49</td><td class="gold-text">£432 / $529</td></tr>
+        <tr><td>Arabic Language</td><td>5 × 45 min</td><td class="highlight">£55 / $68</td><td class="gold-text">£594 / $734</td></tr>
+        <tr><td>Kids Quran Foundation</td><td>5 × 30 min</td><td class="highlight">£30 / $37</td><td class="gold-text">£324 / $400</td></tr>
+      </tbody>
+    </table>
+
+    <div style="margin-top:40px;">
+      <div class="section-label">Group Classes (Per Student)</div>
+      <table class="price-table">
+        <thead>
+          <tr><th>Course</th><th>Group Size</th><th>Classes/Week</th><th>Monthly Fee</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Nazra / Tajweed</td><td>3–5 students</td><td>5 days/week</td><td class="highlight">£18 / $22</td></tr>
+          <tr><td>Islamic Studies</td><td>5–8 students</td><td>5 days/week</td><td class="highlight">£15 / $18</td></tr>
+          <tr><td>Arabic Language</td><td>3–5 students</td><td>5 days/week</td><td class="highlight">£25 / $31</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <ul class="check-list" style="margin-top:32px;">
+      <li><strong>Sibling Discount:</strong> 15% off for second family member enrolled, 20% for third</li>
+      <li><strong>Annual Payment Discount:</strong> 10% off when paying for a full year upfront</li>
+      <li><strong>Scholarship:</strong> Up to 50% fee reduction available for eligible low-income students</li>
+      <li><strong>Ramadan Special:</strong> Free extra class every week during the blessed month of Ramadan</li>
+      <li><strong>Referral Reward:</strong> Refer a friend and receive one free month of classes</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 8 — WEBSITE CONTENT
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 08</div>
+    <h2>Professional Website Content</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="section-label">Home Page</div>
+    <div class="section-title">Hero <span>Section Copy</span></div>
+    <div class="gold-box">
+      <p>Learn the Quran from the World's Best Teachers — Wherever You Are.</p>
+      <cite>Hero Headline — Qiraat Quran Academy</cite>
+    </div>
+    <p class="section-text"><strong>Sub-headline:</strong> "Certified online and onsite Quran classes for children, adults, and new Muslims. Join 10,000+ students in 40+ countries learning with qualified Huffaz and Islamic scholars."</p>
+    <p class="section-text" style="margin-top:12px;"><strong>CTAs:</strong> "Book My Free Trial Class →" | "Explore Our Courses"</p>
+    <p class="section-text" style="margin-top:12px;"><strong>Trust Badges:</strong> ✓ Ijazah-Certified Teachers &nbsp; ✓ Free Trial Class &nbsp; ✓ Flexible Schedules &nbsp; ✓ All Ages Welcome</p>
+
+    <div style="margin-top:40px;">
+      <div class="section-label">About Us Page</div>
+      <div class="section-title">Our <span>Story</span></div>
+      <p class="section-text">Qiraat Quran Academy was founded with one conviction: that authentic Quran education should not be a privilege limited by geography, language, or resources. Our founders — a team of Islamic scholars, educators, and technology professionals — came together to create an institution that honours the sacred tradition of Quran transmission while embracing the possibilities of the modern world.</p>
+      <p class="section-text" style="margin-top:12px;">Today, QQA serves thousands of students across Europe, North America, the Middle East, and Southeast Asia, with a faculty of over 200 certified teachers. Each teacher carries an unbroken chain of Quran transmission, ensuring that every student who learns with us is connected — through their teacher — all the way back to the Prophet Muhammad ﷺ.</p>
+      <p class="section-text" style="margin-top:12px;">We are more than an academy. We are a community, a spiritual home, and a gateway to the eternal words of Allah.</p>
+    </div>
+
+    <div style="margin-top:40px;">
+      <div class="section-label">Testimonials Page</div>
+      <div class="section-title">What Our <span>Students Say</span></div>
+      <div class="testimonials">
+        <div class="testimonial">
+          <p>My daughter started at age 5 with zero knowledge. Within 6 months she was reading Surah Al-Fatiha beautifully. The teacher is patient, kind, and truly cares. We are so grateful to QQA.</p>
+          <div class="testimonial-author">Sister Amina K.</div>
+          <div class="testimonial-role">Parent · London, UK</div>
+        </div>
+        <div class="testimonial">
+          <p>I took Shahada three years ago and always wanted to read the Quran myself. My QQA teacher made it so simple and encouraging. I can now read the whole Quran fluently. SubhanAllah!</p>
+          <div class="testimonial-author">Brother Michael T.</div>
+          <div class="testimonial-role">New Muslim · Toronto, Canada</div>
+        </div>
+        <div class="testimonial">
+          <p>I completed my Hifz with QQA after 3 years. The structured revision system and my teacher's dedication made all the difference. I received my Ijazah certificate — a dream come true.</p>
+          <div class="testimonial-author">Sister Fatima R.</div>
+          <div class="testimonial-role">Hafiza · Dubai, UAE</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:40px;">
+      <div class="section-label">FAQs Page</div>
+      <div class="section-title">Frequently Asked <span>Questions</span></div>
+      <div class="faq">
+        <div class="faq-item">
+          <div class="faq-q">Do I need any prior knowledge to enroll?</div>
+          <div class="faq-a">Not at all. We welcome complete beginners of all ages. Our free placement assessment ensures you are placed at exactly the right level for your current ability.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">How does the online class work technically?</div>
+          <div class="faq-a">Classes are conducted via Zoom or Google Meet in HD video. You will need a stable internet connection, a device with camera and microphone, and access to your QQA student portal.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Are female teachers available for female students?</div>
+          <div class="faq-a">Yes, absolutely. We have a dedicated faculty of qualified female scholars for all women and girls. Female teacher assignment is the default for all female students.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Can I change my teacher if I'm not satisfied?</div>
+          <div class="faq-a">Yes. Student satisfaction is our priority. If for any reason you feel a different teacher would suit your learning style better, simply contact our student services team and we will arrange a switch with no questions asked.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Is there a cancellation policy?</div>
+          <div class="faq-a">Students may cancel or reschedule a class with 12 hours' notice at no charge. A make-up class credit is provided for teacher-initiated cancellations. Monthly subscriptions can be paused for up to 30 days per year.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Do you provide certificates upon completion?</div>
+          <div class="faq-a">Yes. Students receive a beautifully designed, signed, and sealed QQA completion certificate for every course finished. Advanced students in the Hifz programme are eligible for an Ijazah certificate upon examination.</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:40px;">
+      <div class="section-label">Contact Page</div>
+      <div class="section-title">Get In <span>Touch</span></div>
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">📧</div>
+          <h3>Email Us</h3>
+          <p><a href="mailto:qiraatquranacademy@gmail.com" style="color:var(--emerald);font-weight:600;">qiraatquranacademy@gmail.com</a></p>
+          <p style="margin-top:8px;font-size:0.82rem;color:var(--muted);">We typically respond within 24 hours, InshaAllah.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📞</div>
+          <h3>Call / WhatsApp</h3>
+          <p><a href="tel:03441243317" style="color:var(--emerald);font-weight:600;">0344 124 3317</a></p>
+          <p style="margin-top:8px;font-size:0.82rem;color:var(--muted);">Available Mon–Sat, 9 AM – 9 PM (all major time zones).</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📸</div>
+          <h3>Instagram</h3>
+          <p><a href="https://www.instagram.com/qiraatquranacademy_offical" target="_blank" style="color:var(--emerald);font-weight:600;">@qiraatquranacademy_offical</a></p>
+          <p style="margin-top:8px;font-size:0.82rem;color:var(--muted);">Follow us for Quran tips, updates &amp; inspiration.</p>
+        </div>
+      </div>
+
+      <!-- Contact highlight box -->
+      <div style="background:linear-gradient(135deg,var(--emerald-deep),var(--emerald));border-left:4px solid var(--gold);border-radius:8px;padding:28px 32px;margin-top:28px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;">
+        <div style="flex:1;min-width:220px;">
+          <div style="font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:6px;">Direct Contact — Sawaira Mubashar</div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--ivory);font-weight:700;margin-bottom:4px;">Founder &amp; Business Owner</div>
+          <div style="font-size:0.82rem;color:rgba(253,250,244,0.6);">For enquiries, partnerships &amp; admissions</div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="mailto:qiraatquranacademy@gmail.com" style="display:inline-flex;align-items:center;gap:10px;background:rgba(201,168,76,0.15);border:1px solid rgba(201,168,76,0.35);border-radius:40px;padding:10px 20px;color:var(--gold-light);font-size:0.9rem;text-decoration:none;font-weight:500;">
+            ✉&nbsp; qiraatquranacademy@gmail.com
+          </a>
+          <a href="tel:03441243317" style="display:inline-flex;align-items:center;gap:10px;background:rgba(201,168,76,0.15);border:1px solid rgba(201,168,76,0.35);border-radius:40px;padding:10px 20px;color:var(--gold-light);font-size:0.9rem;text-decoration:none;font-weight:500;">
+            📞&nbsp; 0344 124 3317
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 9 — MARKETING STRATEGY
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 09</div>
+    <h2>Marketing Strategy</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="two-col">
+      <div>
+        <div class="section-label">Social Media</div>
+        <div class="section-title">Digital <span>Presence</span></div>
+        <ul class="check-list">
+          <li><strong>Facebook:</strong> Daily Quranic reflections, student success videos, live Q&A with scholars, paid targeted ads to Muslim parents</li>
+          <li><strong>Instagram (<a href="https://www.instagram.com/qiraatquranacademy_offical" target="_blank" style="color:var(--emerald);">@qiraatquranacademy_offical</a>):</strong> Beautiful Quran verse graphics, Reels of Tajweed tips, teacher spotlights, student testimonials</li>
+          <li><strong>TikTok:</strong> Short Tajweed lessons ("Quran Tip of the Day"), Arabic alphabet for beginners, viral Islamic knowledge clips</li>
+          <li><strong>YouTube:</strong> Free Tajweed mini-course (lead magnet), Hifz journey vlogs, parent guidance webinars, weekly Islamic knowledge series</li>
+          <li><strong>WhatsApp:</strong> Dedicated parent broadcast groups, weekly Quran tip messages, enrollment enquiry chatbot</li>
+        </ul>
+      </div>
+      <div>
+        <div class="section-label">Community Outreach</div>
+        <div class="section-title">Local <span>Engagement</span></div>
+        <ul class="check-list">
+          <li>Partnership with local mosques — flyers, Friday sermon announcements, Imam referrals</li>
+          <li>Halal event sponsorship and Islamic conference presence</li>
+          <li>School holiday Quran camps (half-term and summer)</li>
+          <li>Free community Tajweed workshops at mosques to build brand trust</li>
+          <li>Islamic school partnerships for supplementary Quran education</li>
+          <li>Ramadan campaigns — free group classes, challenge programmes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="margin-top:40px;">
+      <div class="section-label">Digital Marketing</div>
+      <div class="section-title">SEO & <span>Paid Ads</span></div>
+      <ul class="check-list">
+        <li><strong>SEO:</strong> Target keywords: "online Quran classes", "Quran teacher near me", "learn Tajweed online", "Hifz programme UK/USA", "Islamic school for kids"</li>
+        <li><strong>Google Ads:</strong> Search campaigns targeting Muslim-majority postcodes and diaspora communities in UK, USA, Canada, Australia</li>
+        <li><strong>Meta Ads:</strong> Lookalike audiences based on enrolled parents; retargeting website visitors with free trial offer</li>
+        <li><strong>Influencer Partnerships:</strong> Collaborate with Muslim YouTubers, Islamic podcasters, and parenting bloggers</li>
+        <li><strong>Email Marketing:</strong> Monthly newsletter with Quranic insights, student spotlights, and course promotions</li>
+        <li><strong>Referral Programme:</strong> "Share the Barakah" — give a friend a free class, earn a free month for yourself</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 10 — CERTIFICATES & TRACKING
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 10</div>
+    <h2>Certificates & Progress Tracking</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="two-col">
+      <div>
+        <div class="section-label">Certificates</div>
+        <div class="section-title">Recognition of <span>Achievement</span></div>
+        <ul class="check-list">
+          <li><strong>Course Completion Certificate:</strong> Awarded upon successfully finishing any QQA course, signed by the Academic Director and verified online</li>
+          <li><strong>Tajweed Proficiency Certificate:</strong> Issued after a live recitation examination assessed by a senior Qari</li>
+          <li><strong>Hifz Certificate:</strong> Awarded to students completing full or partial Quran memorisation</li>
+          <li><strong>Ijazah ul-Quran:</strong> The highest credential — a connected chain of transmission. Requires final examination before a Grand Mufti-approved scholar</li>
+          <li><strong>Arabic Language Certificate:</strong> Levels A1 through C1, aligned with CEFR framework</li>
+        </ul>
+      </div>
+      <div>
+        <div class="section-label">Progress Tracking</div>
+        <div class="section-title">Student <span>Dashboard</span></div>
+        <ul class="check-list">
+          <li><strong>Monthly Progress Reports:</strong> PDF reports covering lessons attended, Quran pages covered, Tajweed errors, and teacher comments</li>
+          <li><strong>Online Student Portal:</strong> Real-time attendance record, homework tracker, assessment scores, and lesson recordings</li>
+          <li><strong>Hifz Tracker:</strong> Visual Juz-by-Juz memorisation map with Sabaq/Sabqi/Manzil indicators</li>
+          <li><strong>Assessment Tests:</strong> Quarterly evaluations with written/oral components and graded feedback</li>
+          <li><strong>Milestone Badges:</strong> Gamified achievement system celebrating Surahs memorised, Tajweed rules mastered, and attendance streaks</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 11 — PARENT COMMUNICATION
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 11</div>
+    <h2>Parent Communication System</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="cards">
+      <div class="card"><div class="card-icon">📊</div><h3>Monthly Progress Report</h3><p>Detailed PDF sent to parents every month covering attendance, curriculum progress, teacher observations, goals for next month, and overall performance rating.</p></div>
+      <div class="card"><div class="card-icon">📱</div><h3>WhatsApp Updates</h3><p>Teachers send a brief post-class WhatsApp message summarising the lesson topic, homework set, and any specific points for parents to reinforce at home.</p></div>
+      <div class="card"><div class="card-icon">🎥</div><h3>Termly Parent Meeting</h3><p>A 30-minute video call every 3 months with the teacher and academic coordinator to review progress, address concerns, and set learning targets together.</p></div>
+      <div class="card"><div class="card-icon">🔔</div><h3>Automated Alerts</h3><p>Instant app/email notifications for lesson scheduling changes, missed classes, new homework, and upcoming assessments or Quran tests.</p></div>
+      <div class="card"><div class="card-icon">🌟</div><h3>Achievement Announcements</h3><p>When a child completes a Surah, passes a Tajweed test, or earns a milestone badge, parents receive a celebratory message and a shareable digital achievement card.</p></div>
+      <div class="card"><div class="card-icon">💬</div><h3>Dedicated Support Line</h3><p>A dedicated parent helpline staffed by our parent liaison team, Monday–Saturday, 9 AM–9 PM in all major time zones.</p><p style="margin-top:10px;font-size:0.88rem;">📞 <a href="tel:03441243317" style="color:var(--emerald);font-weight:600;">0344 124 3317</a><br>✉ <a href="mailto:qiraatquranacademy@gmail.com" style="color:var(--emerald);font-weight:600;">qiraatquranacademy@gmail.com</a></p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 12 — BUSINESS PLAN
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 12</div>
+    <h2>Business Plan & Financial Projections</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="section-label">Startup Costs (Year 0)</div>
+    <div class="section-title">Initial <span>Investment</span></div>
+    <div class="finance-box">
+      <div class="finance-header">STARTUP COST BREAKDOWN</div>
+      <div class="finance-row"><span>Website Development & LMS Platform</span><span class="val">£8,000</span></div>
+      <div class="finance-row"><span>Brand Identity & Marketing Materials</span><span class="val">£3,500</span></div>
+      <div class="finance-row"><span>Teacher Recruitment & Induction</span><span class="val">£5,000</span></div>
+      <div class="finance-row"><span>Safeguarding & Legal Compliance Setup</span><span class="val">£2,000</span></div>
+      <div class="finance-row"><span>Technology (Zoom Pro, CRM, Analytics)</span><span class="val">£2,500</span></div>
+      <div class="finance-row"><span>Digital Marketing Launch Campaign</span><span class="val">£6,000</span></div>
+      <div class="finance-row"><span>Administrative Setup & Overheads (3 months)</span><span class="val">£4,000</span></div>
+      <div class="finance-row finance-total"><span>TOTAL STARTUP INVESTMENT</span><span class="val">£31,000</span></div>
+    </div>
+
+    <div style="margin-top:40px;">
+      <div class="section-label">Revenue Model</div>
+      <div class="section-title">Income <span>Streams</span></div>
+      <ul class="check-list">
+        <li><strong>Monthly Tuition Fees:</strong> Primary revenue — recurring subscription from enrolled students</li>
+        <li><strong>Annual Subscription Plans:</strong> Discounted upfront payment providing predictable cash flow</li>
+        <li><strong>Group Class Packages:</strong> Lower per-student revenue but higher volume and lower teacher cost</li>
+        <li><strong>Ijazah Examination Fees:</strong> Premium one-time fees for formal Ijazah testing and certification</li>
+        <li><strong>Corporate/Mosque Packages:</strong> Bulk enrolment deals with Islamic organisations, schools, and mosques</li>
+        <li><strong>Digital Products:</strong> Tajweed workbooks, Hifz planners, and Arabic learning materials sold via website</li>
+        <li><strong>Ramadan Programmes:</strong> Intensive seasonal programmes at premium pricing</li>
+      </ul>
+    </div>
+
+    <div style="margin-top:40px;">
+      <div class="section-label">Financial Projections</div>
+      <div class="section-title">3-Year <span>Growth Plan</span></div>
+      <div class="finance-box">
+        <div class="finance-header">YEAR 1 — LAUNCH & ESTABLISH</div>
+        <div class="finance-row"><span>Target Students</span><span class="val">200 students</span></div>
+        <div class="finance-row"><span>Average Monthly Revenue per Student</span><span class="val">£55</span></div>
+        <div class="finance-row"><span>Monthly Recurring Revenue (End of Year)</span><span class="val">£11,000/mo</span></div>
+        <div class="finance-row"><span>Annual Gross Revenue</span><span class="val">£85,000</span></div>
+        <div class="finance-row"><span>Operating Costs (Teachers: 70%, Admin: 15%, Marketing: 15%)</span><span class="val">£72,000</span></div>
+        <div class="finance-row finance-total"><span>NET PROFIT — YEAR 1</span><span class="val">£13,000</span></div>
+      </div>
+      <div class="finance-box" style="margin-top:16px;">
+        <div class="finance-header">YEAR 2 — GROWTH & SCALE</div>
+        <div class="finance-row"><span>Target Students</span><span class="val">600 students</span></div>
+        <div class="finance-row"><span>Annual Gross Revenue</span><span class="val">£280,000</span></div>
+        <div class="finance-row"><span>Operating Costs</span><span class="val">£196,000</span></div>
+        <div class="finance-row finance-total"><span>NET PROFIT — YEAR 2</span><span class="val">£84,000</span></div>
+      </div>
+      <div class="finance-box" style="margin-top:16px;">
+        <div class="finance-header">YEAR 3 — EXPANSION & MATURITY</div>
+        <div class="finance-row"><span>Target Students</span><span class="val">1,500 students</span></div>
+        <div class="finance-row"><span>Annual Gross Revenue</span><span class="val">£720,000</span></div>
+        <div class="finance-row"><span>Operating Costs</span><span class="val">£450,000</span></div>
+        <div class="finance-row finance-total"><span>NET PROFIT — YEAR 3</span><span class="val">£270,000</span></div>
+      </div>
+    </div>
+
+    <div style="margin-top:40px;">
+      <div class="section-label">Growth Strategy</div>
+      <div class="section-title">Expansion <span>Roadmap</span></div>
+      <ul class="check-list">
+        <li><strong>Year 1:</strong> Launch online platform in UK, USA, and Canada. Recruit 30 certified teachers. Target English-speaking Muslim diaspora communities.</li>
+        <li><strong>Year 2:</strong> Expand to Europe (France, Germany, Netherlands), Middle East, and Southeast Asia. Localise platform in French, Malay, and Turkish. Open first physical learning centre.</li>
+        <li><strong>Year 3:</strong> Franchise model for physical centres in major cities. Launch QQA Teacher Training Institute. Pursue accreditation from Al-Azhar University, Cairo.</li>
+        <li><strong>Year 4–5:</strong> QQA Mobile App with AI-assisted Tajweed correction, Hifz revision scheduling, and gamified learning. Target 50,000 students in 50 countries.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHAPTER 13 — MARKETING TAGLINES
+════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="container">
+    <div class="chapter-num">Chapter 13</div>
+    <h2>10 Marketing Taglines</h2>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section">
+    <div class="tagline-grid">
+      <div class="tagline-item"><span>"Illuminating Hearts, One Verse at a Time."</span><div class="tagline-num">01 · Official Slogan</div></div>
+      <div class="tagline-item"><span>"The Quran Is for Everyone. Now It's for You."</span><div class="tagline-num">02 · Inclusivity</div></div>
+      <div class="tagline-item"><span>"Learn from the Best. Be Your Best."</span><div class="tagline-num">03 · Quality</div></div>
+      <div class="tagline-item"><span>"Where Every Voice Learns to Recite."</span><div class="tagline-num">04 · Empowerment</div></div>
+      <div class="tagline-item"><span>"Your Teacher Is One Click Away."</span><div class="tagline-num">05 · Convenience</div></div>
+      <div class="tagline-item"><span>"Connecting You to the Words of Allah."</span><div class="tagline-num">06 · Spiritual</div></div>
+      <div class="tagline-item"><span>"World-Class Quran Education. Wherever You Are."</span><div class="tagline-num">07 · Reach</div></div>
+      <div class="tagline-item"><span>"Raise Huffaz. Raise Generations."</span><div class="tagline-num">08 · Parents</div></div>
+      <div class="tagline-item"><span>"The Journey of a Thousand Verses Begins with One Lesson."</span><div class="tagline-num">09 · Journey</div></div>
+      <div class="tagline-item"><span>"Your Ijazah Journey Starts Here."</span><div class="tagline-num">10 · Advanced</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="container">
+    <div class="footer-arabic">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+    <div class="footer-name">Qiraat Quran Academy</div>
+    <div style="font-size:0.82rem; color:var(--gold-light); letter-spacing:2px; text-transform:uppercase; margin-bottom:6px;">Founded by <strong style="color:var(--gold);">Sawaira Mubashar</strong> · Business Owner</div>
+    <div class="footer-slogan">"Illuminating Hearts, One Verse at a Time."</div>
+    <div class="footer-contact">
+      <a href="tel:03441243317">📞 0344 124 3317</a>
+      <a href="mailto:qiraatquranacademy@gmail.com">✉ qiraatquranacademy@gmail.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Courses</a>
+      <a href="#">Our Teachers</a>
+      <a href="#">Enroll Now</a>
+      <a href="#">Contact Us</a>
+    </div>
+    <div class="footer-copy">© 2025 Qiraat Quran Academy · All rights reserved · qiraatquranacademy.com</div>
+  </div>
+</div>
+
+</body>
+</html>
